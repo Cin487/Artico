@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artico - Servicio Técnico</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- FontAwesome para iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- PORTADA IDÉNTICA A LA GRÁFICA -->
+    <section class="hero-banner">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <!-- Logo exacto -->
+          <div class="brand-box">
+            <h1 class="logo-title">
+              <a href="./index.html" class="title-link">ARTICO</a>
+            </h1>
+            <span class="logo-sub">SERVICIO TÉCNICO</span>
+          </div>
+
+          <!-- Eslogan exacto -->
+          <h2 class="hero-slogan">
+            SOLUCIONES CONFIABLES <br /><span class="highlight"
+              >PARA TU HOGAR Y NEGOCIO</span
+            >
+          </h2>
+
+          <!-- Lista de Servicios Interactivos (Idéntica a la imagen) -->
+          <ul class="services-list-graphic">
+            <li>
+              <button class="service-trigger active" data-filter="heladeras">
+                <i class="fa-solid fa-snowflake"></i>
+                <span><strong>HELADERAS</strong>DOMÉSTICAS</span>
+              </button>
+            </li>
+            <li>
+              <button class="service-trigger" data-filter="lavarropas">
+                <i class="fa-solid fa-soap"></i>
+                <span><strong>LAVARROPAS</strong> AUTOMÁTICOS</span>
+              </button>
+            </li>
+            <li>
+              <button class="service-trigger" data-filter="aires">
+                <i class="fa-solid fa-wind"></i>
+                <span><strong>AIRE</strong>ACONDICIONADOS</span>
+              </button>
+            </li>
+            <li>
+              <button class="service-trigger" data-filter="comerciales">
+                <i class="fa-solid fa-shop"></i>
+                <span><strong>HELADERAS</strong> COMERCIALES</span>
+              </button>
+            </li>
+          </ul>
+
+          <!-- Insignia de Garantía idéntica -->
+          <div class="warranty-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+              <strong>GARANTÍA POR ESCRITO</strong>
+              <span>TRABAJOS CON RESPONSABILIDAD Y CONFIANZA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra Inferior de la Gráfica -->
+      <footer class="hero-footer-bar">
+        <div class="footer-bar-content">
+          <div class="feature-item">
+            <i class="fa-solid fa-user-gear"></i>
+            <span>TÉCNICOS ESPECIALIZADOS</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-gears"></i>
+            <span>REPUESTOS ORIGINALES</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>ATENCIÓN RÁPIDA Y EFICIENTE</span>
+          </div>
+
+          <a
+            href="https://wa.me/5491167035110?text=Hola,%20quiero%20consultar%20por%20un%20servicio."
+            target="_blank"
+            class="whatsapp-float"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </footer>
+    </section>
+
+    <!-- SECCIÓN DE TRABAJOS DINÁMICOS (Se actualiza al hacer clic arriba) -->
+    <section class="works-section" id="trabajos">
+      <div class="works-container">
+        <div class="works-header-flex">
+          <div>
+            <h3 class="section-title">Trabajos y Reparaciones en Curso</h3>
+            <p class="section-subtitle">
+              Selecciona una categoría arriba para filtrar los detalles de
+              nuestros servicios.
+            </p>
+          </div>
+          <button class="btn-show-all" data-filter="todos">Ver Todos</button>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <!-- Trabajo 1 -->
+          <div class="work-card" data-category="heladeras">
+            <div class="work-img heladera-dom"></div>
+            <div class="work-info">
+              <span class="badge-cat">Heladeras Domésticas</span>
+              <h4>Reparación de Sistema No-Frost</h4>
+              <p>
+                Cambio de bimetal y resistencia en heladera familiar con
+                problemas de acumulación de hielo.
+              </p>
+              <a
+                href="https://wa.me/5491167035110?text=Hola,%20necesito%20service%20para%20heladera."
+                target="_blank"
+                class="work-action"
+                >Consultar por WhatsApp &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Trabajo 2 -->
+          <div class="work-card" data-category="lavarropas">
+            <div class="work-img lavarropas-img"></div>
+            <div class="work-info">
+              <span class="badge-cat">Lavarropas Automáticos</span>
+              <h4>Cambio de Rulemanes y Retenes</h4>
+              <p>
+                Service completo de tambor y reemplazo de rodamientos en
+                lavarropas automático digital.
+              </p>
+              <a
+                href="https://wa.me/5491167035110?text=Hola,%20necesito%20service%20para%20lavarropas."
+                target="_blank"
+                class="work-action"
+                >Consultar por WhatsApp &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Trabajo 3 -->
+          <div class="work-card" data-category="aires">
+            <div class="work-img aire-img"></div>
+            <div class="work-info">
+              <span class="badge-cat">Aires Acondicionados</span>
+              <h4>Instalación y Carga de Gas</h4>
+              <p>
+                Montaje de equipo Split inverter en domicilio particular con
+                prueba de hermeticidad.
+              </p>
+              <a
+                href="https://wa.me/5491167035110?text=Hola,%20necesito%20service%20de%20aire%20acondicionado."
+                target="_blank"
+                class="work-action"
+                >Consultar por WhatsApp &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Trabajo 4 -->
+          <div class="work-card" data-category="comerciales">
+            <div class="work-img comercial-img"></div>
+            <div class="work-info">
+              <span class="badge-cat">Heladeras Comerciales</span>
+              <h4>Reparación de Motor Compresor</h4>
+              <p>
+                Cambio de unidad compresora y recarga de refrigerante en
+                exhibidora vertical de bebidas.
+              </p>
+              <a
+                href="https://wa.me/5491167035110?text=Hola,%20necesito%20service%20para%20heladera%20comercial."
+                target="_blank"
+                class="work-action"
+                >Consultar por WhatsApp &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Trabajo 5 -->
+          <div class="work-card" data-category="heladeras">
+            <div class="work-img heladera-dom2"></div>
+            <div class="work-info">
+              <span class="badge-cat">Heladeras Domésticas</span>
+              <h4>Cambio de Placa Electrónica</h4>
+              <p>
+                Diagnóstico y sustitución de tarjeta principal por falla de
+                encendido y error de sensores.
+              </p>
+              <a
+                href="https://wa.me/5491167035110?text=Hola,%20necesito%20reparar%20placa%20de%20heladera."
+                target="_blank"
+                class="work-action"
+                >Consultar por WhatsApp &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Trabajo 6 -->
+          <div class="work-card" data-category="aires">
+            <div class="work-img aire-img2"></div>
+            <div class="work-info">
+              <span class="badge-cat">Aires Acondicionados</span>
+              <h4>Mantenimiento Preventivo Integral</h4>
+              <p>
+                Lavado químico de filtros, serpentina y turbina con equipo
+                hidrolavador especializado.
+              </p>
+              <a
+                href="https://wa.me/5491167035110?text=Hola,%20necesito%20mantenimiento%20de%20aire."
+                target="_blank"
+                class="work-action"
+                >Consultar por WhatsApp &rarr;</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./javaScript/script.js"></script>
+  </body>
+</html>
