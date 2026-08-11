@@ -449,3 +449,7 @@ html {
   color: #38bdf8; /* Se pone celeste al pasar el mouse */
   transform: scale(1.02);
 }
+
+.parrafo-foo {
+  font-weight: 300;
+}
